@@ -23,7 +23,7 @@ export const destinations: Destination[] = [
         id: 3,
         name: "Fes",
         description: "Ancient city with the world's oldest university",
-        image: "/images/2ef5594a-d779-4469-b473-1a3aec5cfe45.jpg",
+        image: "/images/University-of-Al-Quaraouiyine-in-Fes.jpg",
         hotels: 68,
         cars: 32,
         activities: 41
@@ -41,7 +41,7 @@ export const destinations: Destination[] = [
         id: 5,
         name: "Agadir",
         description: "Beach resort with modern amenities",
-        image: "/images/image00002-scaled.jpeg",
+        image: "/images/plage-riu-palace-tikida-agadir_818766_gmob.png",
         hotels: 72,
         cars: 38,
         activities: 46
