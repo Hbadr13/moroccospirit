@@ -82,7 +82,8 @@ export default function Deals() {
         return trendingItems.tour.map((item: TrendingItem) => (
             <div
                 key={item.id}
-                className="bg-white   transition-transform "
+
+                className="bg-white   min-w-[85vw] max-w-[400px]   transition-transform "
             >
                 <div className="relative rounded-sm  overflow-hidden">
                     <div
@@ -92,7 +93,7 @@ export default function Deals() {
                 </div>
 
                 <div className="pt-4">
-                    <h3 className="text-sm font-bold text-gray-500 mb-1">
+                    <h3 className="text-sm font-bold text-gray-700 mb-1">
                         {item.title}
                     </h3>
                     <div className="text-gray-600 text-sm font-medium mb-2">
@@ -119,7 +120,7 @@ export default function Deals() {
 
 
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="flex mt-3 overflow-x-auto pb-8 gap-3 scrollbar-thin scrollbar-thumb-blue-600 scrollbar-track-gray-200">
                     {renderTrendingItems()}
                 </div>
             </div>

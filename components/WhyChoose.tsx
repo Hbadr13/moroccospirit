@@ -24,13 +24,13 @@ export default function WhyChoose() {
                     </div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     {features.map((feature: Feature) => {
                         const IconComponent = iconMap[feature.icon];
                         return (
                             <div
                                 key={feature.id}
-                                className="bg-white p-8 rounded-xl  text-center"
+                                className="bg-white p-5 rounded-xl  text-center"
                             >
                                 <div className="w-16 h-16  rounded-full flex items-center justify-center mx-auto mb-6">
                                     <IconComponent className="w-14 h-14 text-sky-600" />
@@ -40,7 +40,7 @@ export default function WhyChoose() {
                                 </h3>
 
 
-                                <p className="text-gray-600 text-xs">
+                                <p className="text-gray-600 ">
                                     {feature.description}
                                 </p>
                             </div>

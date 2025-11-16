@@ -445,7 +445,7 @@ export default function Hero() {
         <section
             className="relative min-h-screen bg-cover bg-center bg-no-repeat pt-32 pb-20"
             style={{
-                backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/images/here-morocco.jpg)'
+                backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/images/hero-morocco.jpg)'
             }}
             id="home"
         >
@@ -478,7 +478,7 @@ export default function Hero() {
                 <div className="max-w-6xl mx-auto ">
                     {/* Navigation Tabs */}
                     <motion.div
-                        className="flex flex-wrap justify-center gap-4 mb-8"
+                        className="flex flex-row justify-center gap-4 mb-8"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.6, delay: 0.6 }}
