@@ -72,6 +72,7 @@ import { JSX, useState } from 'react';
 import { trendingItems } from '@/lib/data';
 import { Star, MapPin, Clock, Bed, Bath, Square } from 'lucide-react';
 import { TrendingItem, TrendingType } from '@/types';
+import { Swiper } from './ui/Swiper';
 
 const trendingTypes: string[] = ['Tour', 'Hotel', 'Activity', 'Rental', 'Car'];
 
@@ -83,7 +84,7 @@ export default function Deals() {
             <div
                 key={item.id}
 
-                className="bg-white   min-w-[85vw] max-w-[400px]   transition-transform "
+                className="bg-white  max-w-[310px] group/child relative w-[90vw]   transition-transform "
             >
                 <div className="relative rounded-sm  overflow-hidden">
                     <div
@@ -120,8 +121,11 @@ export default function Deals() {
 
 
 
-                <div className="flex mt-3 overflow-x-auto pb-8 gap-3 scrollbar-thin scrollbar-thumb-blue-600 scrollbar-track-gray-200">
-                    {renderTrendingItems()}
+                <div className=" ">
+                    <Swiper
+                        items={renderTrendingItems()}
+                    >
+                    </Swiper>
                 </div>
             </div>
         </section>

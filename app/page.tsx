@@ -16,9 +16,6 @@ export default function Home() {
       <Trending />
       <TravelTips />
       <WhyChoose />
-
-
-
       <Deals />
       <Footer />
     </main>

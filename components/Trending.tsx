@@ -5,6 +5,7 @@ import { trendingItems } from '@/lib/data';
 import { Star, MapPin, Clock, Bed, Bath, Square } from 'lucide-react';
 import { TrendingItem, TrendingType } from '@/types';
 import Image from 'next/image';
+import { Swiper } from './ui/Swiper';
 
 const trendingTypes: string[] = ['Tour', 'Hotel', 'Activity', 'Rental', 'Car'];
 
@@ -17,7 +18,7 @@ export default function Trending() {
         return items.map((item: TrendingItem) => (
             <div
                 key={item.id}
-                className=" group min-w-[85vw] max-w-[400px]   rounded-t-md overflow-hidden relative rounded-xl border border-gray-300      transition-transform  "
+                className=" max-w-[310px] group/child relative w-[90vw]   rounded-t-md overflow-hidden  rounded-xl border border-gray-300      transition-transform  "
             >
                 <div className=" relative z-10  h-[200px]  w-full">
                     <Image
@@ -142,8 +143,10 @@ export default function Trending() {
                     ))}
                 </div>
 
-                <div className="flex overflow-x-auto pb-8 gap-3 scrollbar-thin scrollbar-thumb-blue-600 scrollbar-track-gray-200">
-                    {renderTrendingItems()}
+                <div className="">
+                    <Swiper
+                        items={renderTrendingItems()}
+                    />
                 </div>
             </div>
         </section>
